@@ -14,10 +14,15 @@ class Student:
                 f"Age: {self.age}\n"
                 f"City: {self.city}\n"
                 f"Marks: {self.marks}\n")
+    def show_marks(self):
+        average = sum(self.marks) / len(self.marks)
+        percentage = average
+        return f"Average Marks: {average}\nPercentage: {percentage}%"
 
-
-s1 = Student("ram", 20, "delhi", 90)
-s2 = Student("hari", 12, "mumbai", 89)
+s1 = Student("ram", 20, "delhi", [90, 85, 92])
+s2 = Student("hari", 12, "mumbai", [89, 91, 88])
 
 print(s1.display())
 print(s2.display())
+print(s1.show_marks())
+print(s2.show_marks())
